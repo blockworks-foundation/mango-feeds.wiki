@@ -8,6 +8,7 @@ _Currently there are two actively maintained release streams._
 ```
 # change version in Cargo.tom
 git co release/connector-v0.4.x && git merge --ff-only main
+# adjust version in Cargo.toml
 git tag connector-v0.4.zzz
 git push origin release/connector-v0.4.x --tags
 ```
